@@ -7,6 +7,7 @@
 <style>
   body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 920px; margin: 40px auto; padding: 0 16px; line-height: 1.5; color: #1f2328; }
   h1 { font-size: 1.6rem; margin-bottom: .3rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
   table { border-collapse: collapse; width: 100%; margin-top: 1.2rem; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #d8dee4; vertical-align: top; }
   th { font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; color: #59636e; }
@@ -62,6 +63,25 @@ Each run writes tests for one project; Claude Opus 5.5 reviews them before the p
       <td>PR08</td><td>BlazorAdmin</td><td>User and role management clients, auth state</td>
       <td><a href="PR08-new-tests/NDependReport.html">NDepend report</a></td>
       <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr08-blazoradmin">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/cd979b66651c8465726f8165b22e970290f781e3">commit cd979b6</a></td>
+    </tr>
+  </tbody>
+</table>
+<h2>Bug fixes</h2>
+<p>Small bugs noticed while reviewing the tests above. Each fix comes with a regression test that fails on <code>main</code>.</p>
+<table>
+  <thead><tr><th>Project</th><th>Bug</th><th>Pull request</th><th>Code</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>Web (Identity)</td><td>An expired or invalid email-confirmation link returned an error 500; the page now says it could not confirm the email</td><td><a href="https://github.com/NimblePros/eShopOnWeb/pull/404">#404</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:fix/confirm-email-error">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/7e64ce7d">commit 7e64ce7</a></td>
+    </tr>
+    <tr>
+      <td>BlazorAdmin</td><td><code>ListPaged</code> ignored <code>pageSize</code> and shared the <code>List</code> cache entry</td><td>to come</td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:fix/blazoradmin-listpaged">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/835496c16d21182fe4519d84ec732918192788d7">commit 835496c</a></td>
+    </tr>
+    <tr>
+      <td>Web</td><td>The cached catalog page was keyed on the default page size, not the requested one</td><td>to come</td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:fix/catalog-items-cache-key">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/8f7834a3aa959ee9ee149c822a5bd8163d86462d">commit 8f7834a</a></td>
     </tr>
   </tbody>
 </table>
