@@ -21,6 +21,19 @@
 <a href="https://github.com/NimblePros/eShopOnWeb">NimblePros/eShopOnWeb</a>
 (issue <a href="https://github.com/NimblePros/eShopOnWeb/issues/397">#397</a>, NDepend rule ND1600 "Code should be tested").
 Each run writes tests for one project; Claude Opus 5.5 reviews them before the pull request.</p>
+<h2>Coverage with the 8 test pull requests</h2>
+<table>
+  <thead><tr><th>Metric</th><th><code>main</code></th><th><code>main</code> + 8 test PRs</th></tr></thead>
+  <tbody>
+    <tr><td>Coverage of JustMyCode (NDepend quality gate)</td><td>61.29%</td><td><b>77.19%</b></td></tr>
+    <tr><td>Overall coverage, generated code included</td><td>40.70%</td><td><b>49.85%</b></td></tr>
+    <tr><td>Lines covered</td><td>1,904</td><td>2,332 (+428)</td></tr>
+  </tbody>
+</table>
+<p>Measured by NDepend on <code>main</code> (decc7d8), then on <code>main</code> with the 8 test pull requests merged:
+same 5 test projects, coverlet. The 6 tests that need Docker (SQL Server) don't run on this machine, before or after.
+No production code is changed.</p>
+<h2>Test pull requests</h2>
 <table>
   <thead><tr><th>Run</th><th>Project</th><th>Scope</th><th>Report</th><th>Code</th></tr></thead>
   <tbody>
