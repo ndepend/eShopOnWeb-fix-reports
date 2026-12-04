@@ -19,63 +19,55 @@
 <h1>eShopOnWeb: NDepend.AI fix reports</h1>
 <p>Reports of the NDepend.AI runs behind the NDepend pull requests to
 <a href="https://github.com/NimblePros/eShopOnWeb">NimblePros/eShopOnWeb</a>
-(issue <a href="https://github.com/NimblePros/eShopOnWeb/issues/397">#397</a>, NDepend rule ND1600 "Code should be tested").
-Each run writes tests for one project; Claude Opus 5.5 reviews them before the pull request.</p>
-<h2>Coverage with the 8 test pull requests</h2>
-<table>
-  <thead><tr><th>Metric</th><th><code>main</code></th><th><code>main</code> + 8 test PRs</th></tr></thead>
-  <tbody>
-    <tr><td>Coverage of JustMyCode (NDepend quality gate)</td><td>61.29%</td><td><b>77.19%</b></td></tr>
-    <tr><td>Overall coverage, generated code included</td><td>40.70%</td><td><b>49.85%</b></td></tr>
-    <tr><td>Lines covered</td><td>1,904</td><td>2,332 (+428)</td></tr>
-  </tbody>
-</table>
-<p>Measured by NDepend on <code>main</code> (decc7d8), then on <code>main</code> with the 8 test pull requests merged:
-same 5 test projects, coverlet. The 6 tests that need Docker (SQL Server) don't run on this machine, before or after.
-No production code is changed.</p>
+(issue <a href="https://github.com/NimblePros/eShopOnWeb/issues/397">#397</a>, NDepend rule ND1600 "Code should be tested", now split per project: <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a> Web, <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a> BlazorAdmin).
+Each run writes tests for one project; Claude Opus 5.5 reviews them before the pull request.
+The repository allows one open pull request per outside contributor, so they are sent one at a time, in the order below.</p>
 <h2>Test pull requests</h2>
+<p>The runs were made on 1 December 2026 on <code>main</code> decc7d8. Since then, <code>main</code> has gained its own tests for part of the same code
+(<a href="https://github.com/NimblePros/eShopOnWeb/issues/419">#419</a>, <a href="https://github.com/NimblePros/eShopOnWeb/issues/421">#421</a>, <a href="https://github.com/NimblePros/eShopOnWeb/issues/424">#424</a>), so the queued branches are rebased on the current <code>main</code>, and the tests that overlap are dropped
+(each pull request says which).</p>
 <table>
-  <thead><tr><th>Run</th><th>Project</th><th>Scope</th><th>Report</th><th>Code</th></tr></thead>
+  <thead><tr><th>Run</th><th>Project</th><th>Scope</th><th>Status</th><th>Report</th><th>Code</th></tr></thead>
   <tbody>
     <tr>
-      <td>PR01</td><td>Infrastructure</td><td>JWT token issuance and signing key validation</td>
+      <td>PR06</td><td>BlazorAdmin</td><td>HttpService and catalog item service</td><td>Next, after <a href="https://github.com/NimblePros/eShopOnWeb/issues/428">#428</a> (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a>)</td>
+      <td><a href="PR06-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr06-blazoradmin">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/8e2c219df969cccfe37d4d366c1cf75a33b6b90a">commit 8e2c219</a></td>
+    </tr>
+    <tr>
+      <td>PR07</td><td>BlazorAdmin</td><td>Catalog caching decorators and toasts</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a>)</td>
+      <td><a href="PR07-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr07-blazoradmin">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/d8c122f73ee255c92c06aa3873984e48d88f652a">commit d8c122f</a></td>
+    </tr>
+    <tr>
+      <td>PR08</td><td>BlazorAdmin</td><td>User and role management clients, auth state</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a>)</td>
+      <td><a href="PR08-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr08-blazoradmin">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/b3cf5499329bc1ccb7aefa6062d332b87fd0de55">commit b3cf549</a></td>
+    </tr>
+    <tr>
+      <td>PR05</td><td>Web</td><td>Account management pages (password, profile, 2FA, external logins)</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a>)</td>
+      <td><a href="PR05-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr05-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/1ea99e8beed986ad6f63d9cf7a646ab3f04fa9ab">commit 1ea99e8</a></td>
+    </tr>
+    <tr>
+      <td>PR04</td><td>Web</td><td>Account pages (login, register, logout, email confirmation), admin catalog edit</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a>)</td>
+      <td><a href="PR04-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr04-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/f97676721ea89b5a0a1c946bec2fa92e087c7525">commit f976767</a></td>
+    </tr>
+    <tr>
+      <td>PR03</td><td>Web</td><td>Catalog paging, basket, checkout, user log enrichment</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a>)</td>
+      <td><a href="PR03-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr03-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/aa54ac1fcbe21d17130ca656c6585b622f2f4d87">commit aa54ac1</a></td>
+    </tr>
+    <tr>
+      <td>PR01</td><td>Infrastructure</td><td>JWT token issuance and signing key validation</td><td>Not sent: <a href="https://github.com/NimblePros/eShopOnWeb/issues/421">#421</a> covers it</td>
       <td><a href="PR01-new-tests/NDependReport.html">NDepend report</a></td>
       <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr01-infrastructure">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/434ece129b1af6a887e3b9c21d4549ac62649150">commit 434ece1</a></td>
     </tr>
     <tr>
-      <td>PR02</td><td>PublicApi</td><td>User and role management endpoints</td>
+      <td>PR02</td><td>PublicApi</td><td>User and role management endpoints</td><td>Not sent: <a href="https://github.com/NimblePros/eShopOnWeb/issues/424">#424</a> and <a href="https://github.com/NimblePros/eShopOnWeb/issues/425">#425</a> cover it</td>
       <td><a href="PR02-new-tests/NDependReport.html">NDepend report</a></td>
       <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr02-publicapi">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/b8a5159ee4cbb39c4c1e43b0f1915181d32fab69">commit b8a5159</a></td>
-    </tr>
-    <tr>
-      <td>PR03</td><td>Web</td><td>Catalog services, sign-in helpers, basket and checkout</td>
-      <td><a href="PR03-new-tests/NDependReport.html">NDepend report</a></td>
-      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr03-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/15f955c088d612ce316c52053ef3821c0d90f5cb">commit 15f955c</a></td>
-    </tr>
-    <tr>
-      <td>PR04</td><td>Web</td><td>Account pages, admin catalog edit, API health check, GitHub claims</td>
-      <td><a href="PR04-new-tests/NDependReport.html">NDepend report</a></td>
-      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr04-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/73fbec2628aea6dead0decd9c9698037d4680235">commit 73fbec2</a></td>
-    </tr>
-    <tr>
-      <td>PR05</td><td>Web</td><td>Account management pages (password, profile, 2FA, external logins)</td>
-      <td><a href="PR05-new-tests/NDependReport.html">NDepend report</a></td>
-      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr05-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/6c77a9645645388eb7b5fcb645aef46459a7df8e">commit 6c77a96</a></td>
-    </tr>
-    <tr>
-      <td>PR06</td><td>BlazorAdmin</td><td>HttpService and catalog client services</td>
-      <td><a href="PR06-new-tests/NDependReport.html">NDepend report</a></td>
-      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr06-blazoradmin">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/1640662bcc3e6fcdadf80e93e5c0c15c1587225b">commit 1640662</a></td>
-    </tr>
-    <tr>
-      <td>PR07</td><td>BlazorAdmin</td><td>Catalog caching decorators and toasts</td>
-      <td><a href="PR07-new-tests/NDependReport.html">NDepend report</a></td>
-      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr07-blazoradmin">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/9188c7935c8c3bb8684293c495c46aa3343e439c">commit 9188c79</a></td>
-    </tr>
-    <tr>
-      <td>PR08</td><td>BlazorAdmin</td><td>User and role management clients, auth state</td>
-      <td><a href="PR08-new-tests/NDependReport.html">NDepend report</a></td>
-      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr08-blazoradmin">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/cd979b66651c8465726f8165b22e970290f781e3">commit cd979b6</a></td>
     </tr>
   </tbody>
 </table>
@@ -85,18 +77,30 @@ No production code is changed.</p>
   <thead><tr><th>Project</th><th>Bug</th><th>Pull request</th><th>Code</th></tr></thead>
   <tbody>
     <tr>
-      <td>Web (Identity)</td><td>An expired or invalid email-confirmation link returned an error 500; the page now says it could not confirm the email</td><td><a href="https://github.com/NimblePros/eShopOnWeb/pull/404">#404</a></td>
+      <td>Web (Identity)</td><td>An expired or invalid email-confirmation link returned an error 500; the page now says it could not confirm the email</td><td><a href="https://github.com/NimblePros/eShopOnWeb/pull/404">#404</a> (merged)</td>
       <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:fix/confirm-email-error">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/7e64ce71704f1d20257f1834ec99c0dbcee85938">commit 7e64ce7</a></td>
     </tr>
     <tr>
-      <td>BlazorAdmin</td><td><code>ListPaged</code> ignored <code>pageSize</code> and shared the <code>List</code> cache entry</td><td>to come</td>
-      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:fix/blazoradmin-listpaged">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/835496c16d21182fe4519d84ec732918192788d7">commit 835496c</a></td>
+      <td>BlazorAdmin</td><td><code>ListPaged</code> ignored <code>pageSize</code> and shared the <code>List</code> cache entry</td><td><a href="https://github.com/NimblePros/eShopOnWeb/pull/428">#428</a> (open)</td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:fix/blazoradmin-listpaged">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/ec621bff6b97dc4eee17bd0523e3dbb124b2abe0">commit ec621bf</a></td>
     </tr>
     <tr>
-      <td>Web</td><td>The cached catalog page was keyed on the default page size, not the requested one</td><td>to come</td>
+      <td>Web</td><td>The cached catalog page was keyed on the default page size, not the requested one</td><td>Not sent: fixed on <code>main</code> by <a href="https://github.com/NimblePros/eShopOnWeb/issues/419">#419</a></td>
       <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:fix/catalog-items-cache-key">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/8f7834a3aa959ee9ee149c822a5bd8163d86462d">commit 8f7834a</a></td>
     </tr>
   </tbody>
 </table>
+<h2>Coverage measured on 1 December</h2>
+<table>
+  <thead><tr><th>Metric</th><th><code>main</code> decc7d8</th><th>+ the 8 test branches as run</th></tr></thead>
+  <tbody>
+    <tr><td>Coverage of JustMyCode (NDepend quality gate)</td><td>61.29%</td><td><b>77.19%</b></td></tr>
+    <tr><td>Overall coverage, generated code included</td><td>40.70%</td><td><b>49.85%</b></td></tr>
+    <tr><td>Lines covered</td><td>1,904</td><td>2,332 (+428)</td></tr>
+  </tbody>
+</table>
+<p>Measured by NDepend on <code>main</code> decc7d8, then with the 8 test branches as the runs left them merged:
+same 5 test projects, coverlet. The 6 tests that need Docker (SQL Server) don't run on this machine, before or after.
+Not re-measured since <code>main</code> gained its own tests.</p>
 </body>
 </html>
