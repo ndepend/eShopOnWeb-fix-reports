@@ -1,135 +1,136 @@
 {
-  "note": "Edited by tools/submit_next.ps1 and by Claude. status: queued | open | merged | not-ready | conflict | check-failed | closed-unmerged",
-  "upstream": "NimblePros/eShopOnWeb",
-  "fork": "ndepend/eShopOnWeb",
-  "entries": [
-    {
-      "id": "PR05",
-      "branch": "test/397-pr05-web",
-      "commit": "27a19d5866424561ee54bc7951b1d97442169e7e",
-      "issues": [
-        414
-      ],
-      "status": "open",
-      "pr": 444
-    },
-    {
-      "id": "PR04",
-      "branch": "test/397-pr04-web",
-      "commit": "635faadde5185b47daffbaabc7ba7782c1dd9ddc",
-      "issues": [
-        414
-      ],
-      "status": "queued"
-    },
-    {
-      "id": "PR03",
-      "branch": "test/397-pr03-web",
-      "commit": "aa54ac1fcbe21d17130ca656c6585b622f2f4d87",
-      "issues": [
-        414
-      ],
-      "status": "queued"
-    },
-    {
-      "id": "SEC1",
-      "branch": "fix/pin-bcl-cryptography",
-      "commit": null,
-      "issues": [
-        98
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR09",
-      "branch": "holidays/pr09-web",
-      "commit": null,
-      "issues": [
-        414
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR10",
-      "branch": "holidays/pr10-bunit-catalog",
-      "commit": null,
-      "issues": [
-        415
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR11",
-      "branch": "holidays/pr11-publicapi",
-      "commit": null,
-      "issues": [
-        397
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR12",
-      "branch": "holidays/pr12-bunit-roles",
-      "commit": null,
-      "issues": [
-        415
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR13",
-      "branch": "holidays/pr13-bunit-users",
-      "commit": null,
-      "issues": [
-        415
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR14",
-      "branch": "holidays/pr14-bunit-shared",
-      "commit": null,
-      "issues": [
-        415
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR15",
-      "branch": "holidays/pr15-hygiene",
-      "commit": null,
-      "issues": [
-        98
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR16",
-      "branch": "holidays/pr16-nd2012",
-      "commit": null,
-      "issues": [
-        411,
-        412
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR17",
-      "branch": "holidays/pr17-publicapi-cycles",
-      "commit": null,
-      "issues": [
-        395
-      ],
-      "status": "not-ready"
-    },
-    {
-      "id": "PR18",
-      "branch": "holidays/pr18-cycles-layout",
-      "commit": null,
-      "issues": [
-        395
-      ],
-      "status": "not-ready"
-    }
-  ]
+    "note":  "Edited by tools/submit_next.ps1 and by Claude. status: queued | open | merged | not-ready | conflict | check-failed | closed-unmerged",
+    "upstream":  "NimblePros/eShopOnWeb",
+    "fork":  "ndepend/eShopOnWeb",
+    "entries":  [
+                    {
+                        "id":  "PR05",
+                        "branch":  "test/397-pr05-web",
+                        "commit":  "27a19d5866424561ee54bc7951b1d97442169e7e",
+                        "issues":  [
+                                       414
+                                   ],
+                        "status":  "merged",
+                        "pr":  444,
+                        "mergedAt":  "2026-12-14T19:45:53Z"
+                    },
+                    {
+                        "id":  "PR04",
+                        "branch":  "test/397-pr04-web",
+                        "commit":  "635faadde5185b47daffbaabc7ba7782c1dd9ddc",
+                        "issues":  [
+                                       414
+                                   ],
+                        "status":  "queued"
+                    },
+                    {
+                        "id":  "PR03",
+                        "branch":  "test/397-pr03-web",
+                        "commit":  "aa54ac1fcbe21d17130ca656c6585b622f2f4d87",
+                        "issues":  [
+                                       414
+                                   ],
+                        "status":  "queued"
+                    },
+                    {
+                        "id":  "SEC1",
+                        "branch":  "fix/pin-bcl-cryptography",
+                        "commit":  null,
+                        "issues":  [
+                                       98
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR09",
+                        "branch":  "holidays/pr09-web",
+                        "commit":  null,
+                        "issues":  [
+                                       414
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR10",
+                        "branch":  "holidays/pr10-bunit-catalog",
+                        "commit":  null,
+                        "issues":  [
+                                       415
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR11",
+                        "branch":  "holidays/pr11-publicapi",
+                        "commit":  null,
+                        "issues":  [
+                                       397
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR12",
+                        "branch":  "holidays/pr12-bunit-roles",
+                        "commit":  null,
+                        "issues":  [
+                                       415
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR13",
+                        "branch":  "holidays/pr13-bunit-users",
+                        "commit":  null,
+                        "issues":  [
+                                       415
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR14",
+                        "branch":  "holidays/pr14-bunit-shared",
+                        "commit":  null,
+                        "issues":  [
+                                       415
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR15",
+                        "branch":  "holidays/pr15-hygiene",
+                        "commit":  null,
+                        "issues":  [
+                                       98
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR16",
+                        "branch":  "holidays/pr16-nd2012",
+                        "commit":  null,
+                        "issues":  [
+                                       411,
+                                       412
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR17",
+                        "branch":  "holidays/pr17-publicapi-cycles",
+                        "commit":  null,
+                        "issues":  [
+                                       395
+                                   ],
+                        "status":  "not-ready"
+                    },
+                    {
+                        "id":  "PR18",
+                        "branch":  "holidays/pr18-cycles-layout",
+                        "commit":  null,
+                        "issues":  [
+                                       395
+                                   ],
+                        "status":  "not-ready"
+                    }
+                ]
 }
