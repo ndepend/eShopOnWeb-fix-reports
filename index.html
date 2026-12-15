@@ -20,12 +20,13 @@
 <p>Reports of the NDepend.AI runs behind the NDepend pull requests to
 <a href="https://github.com/NimblePros/eShopOnWeb">NimblePros/eShopOnWeb</a>
 (issue <a href="https://github.com/NimblePros/eShopOnWeb/issues/397">#397</a>, NDepend rule ND1600 "Code should be tested", now split per project: <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a> Web, <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a> BlazorAdmin).
-Each run writes tests for one project; Claude Opus 5.5 reviews them before the pull request.
+Each run writes tests for one project; Claude reviews them before the pull request (Opus 5.5 up to PR08, Fable 5.2 from PR09).
 The repository allows one open pull request per outside contributor, so they are sent one at a time, in the order below.</p>
 <h2>Test pull requests</h2>
 <p>The runs were made on 1 December 2026 on <code>main</code> decc7d8. Since then, <code>main</code> has gained its own tests for part of the same code
 (<a href="https://github.com/NimblePros/eShopOnWeb/issues/419">#419</a>, <a href="https://github.com/NimblePros/eShopOnWeb/issues/421">#421</a>, <a href="https://github.com/NimblePros/eShopOnWeb/issues/424">#424</a>), so the queued branches are rebased on the current <code>main</code>, and the tests that overlap are dropped
-(each pull request says which).</p>
+(each pull request says which).
+PR09 comes from a second series of runs, made on 14 December 2026 on <code>main</code> a5d24f0 with PR03, PR04 and PR05 applied.</p>
 <table>
   <thead><tr><th>Run</th><th>Project</th><th>Scope</th><th>Status</th><th>Report</th><th>Code</th></tr></thead>
   <tbody>
@@ -58,6 +59,11 @@ The repository allows one open pull request per outside contributor, so they are
       <td>PR03</td><td>Web</td><td>Catalog paging, basket, checkout, user log enrichment</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a>)</td>
       <td><a href="PR03-new-tests/NDependReport.html">NDepend report</a></td>
       <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr03-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/aa54ac1fcbe21d17130ca656c6585b622f2f4d87">commit aa54ac1</a></td>
+    </tr>
+    <tr>
+      <td>PR09</td><td>Web</td><td>2FA pages, external logins, profile update: the failure paths left</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a>)</td>
+      <td><a href="PR09-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr09-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/95c9409164f63bed9b427ca0d1a6adab16ab9abf">commit 95c9409</a></td>
     </tr>
     <tr>
       <td>PR01</td><td>Infrastructure</td><td>JWT token issuance and signing key validation</td><td>Not sent: <a href="https://github.com/NimblePros/eShopOnWeb/issues/421">#421</a> covers it</td>
