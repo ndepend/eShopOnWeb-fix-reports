@@ -17,11 +17,13 @@
                     {
                         "id":  "PR04",
                         "branch":  "test/397-pr04-web",
-                        "commit":  "635faadde5185b47daffbaabc7ba7782c1dd9ddc",
+                        "commit":  "17911a4a749aa566088e3f5608a335571013fa3d",
                         "issues":  [
                                        414
                                    ],
-                        "status":  "queued"
+                        "status":  "open",
+                        "pr":  447,
+                        "openedAt":  "2026-12-15"
                     },
                     {
                         "id":  "PR03",
