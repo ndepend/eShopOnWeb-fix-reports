@@ -86,7 +86,21 @@ function Publish-Reports([string]$message) {
    Invoke-Git $Reports add -A | Out-Null
    $staged = Invoke-Git $Reports diff --cached --name-only
    if (-not $staged) { return }
-   Invoke-Git $Reports commit -q -m $message | Out-Null
+   # A machine with no git identity (a fresh laptop) cannot commit: commit as the author of this repo's previous commit
+   $hadIdentity = [bool](& git -C $Reports config user.email)
+   if (-not $hadIdentity) {
+      $who = "$(& git -C $Reports log -1 '--format=%an|%ae')".Split('|')
+      $env:GIT_AUTHOR_NAME = $who[0]; $env:GIT_AUTHOR_EMAIL = $who[1]
+      $savedCommitter = @($env:GIT_COMMITTER_NAME, $env:GIT_COMMITTER_EMAIL)
+      $env:GIT_COMMITTER_NAME = $who[0]; $env:GIT_COMMITTER_EMAIL = $who[1]
+   }
+   try { Invoke-Git $Reports commit -q -m $message | Out-Null }
+   finally {
+      if (-not $hadIdentity) {
+         $env:GIT_AUTHOR_NAME = $null; $env:GIT_AUTHOR_EMAIL = $null
+         $env:GIT_COMMITTER_NAME = $savedCommitter[0]; $env:GIT_COMMITTER_EMAIL = $savedCommitter[1]
+      }
+   }
    Invoke-Git $Reports push -q | Out-Null
    Write-Step "reports site updated: $message" Green
 }
