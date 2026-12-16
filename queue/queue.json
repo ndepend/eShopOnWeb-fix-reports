@@ -54,12 +54,12 @@
     },
     {
       "id": "PR10",
-      "branch": "holidays/pr10-bunit-catalog",
-      "commit": null,
+      "branch": "test/397-pr10-blazoradmin",
+      "commit": "e91b689d5ed05956066730108c442c324b89dfd5",
       "issues": [
         415
       ],
-      "status": "not-ready"
+      "status": "queued"
     },
     {
       "id": "PR11",
@@ -72,30 +72,30 @@
     },
     {
       "id": "PR12",
-      "branch": "holidays/pr12-bunit-roles",
-      "commit": null,
+      "branch": "test/397-pr12-blazoradmin",
+      "commit": "68437427caa8fa2b41b561170b398fc3e4e3d2f1",
       "issues": [
         415
       ],
-      "status": "not-ready"
+      "status": "queued"
     },
     {
       "id": "PR13",
-      "branch": "holidays/pr13-bunit-users",
-      "commit": null,
+      "branch": "test/397-pr13-blazoradmin",
+      "commit": "57d65f66c1030b90d5d486ea2db8e548c6de0142",
       "issues": [
         415
       ],
-      "status": "not-ready"
+      "status": "queued"
     },
     {
       "id": "PR14",
-      "branch": "holidays/pr14-bunit-shared",
-      "commit": null,
+      "branch": "test/397-pr14-blazoradmin",
+      "commit": "85b1d3279cc1f45b649bb5ebda72371973505843",
       "issues": [
         415
       ],
-      "status": "not-ready"
+      "status": "queued"
     },
     {
       "id": "PR15",

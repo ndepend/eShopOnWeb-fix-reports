@@ -54,9 +54,13 @@ function Invoke-GitHub([string]$method, [string]$path, $body = $null) {
    $uri = "https://api.github.com$path"
    if ($body -ne $null) {
       $json = $body | ConvertTo-Json -Depth 5
-      return Invoke-RestMethod -Method $method -Uri $uri -Headers $headers -Body ([Text.Encoding]::UTF8.GetBytes($json)) -ContentType 'application/json; charset=utf-8'
+      $r = Invoke-RestMethod -Method $method -Uri $uri -Headers $headers -Body ([Text.Encoding]::UTF8.GetBytes($json)) -ContentType 'application/json; charset=utf-8'
+      return $r
    }
-   return Invoke-RestMethod -Method $method -Uri $uri -Headers $headers
+   # Windows PowerShell 5.1 hands a JSON list over as ONE object: through a variable, 'return' gives its items one by one,
+   # so the callers' Where-Object and foreach see each pull request, review or comment
+   $r = Invoke-RestMethod -Method $method -Uri $uri -Headers $headers
+   return $r
 }
 
 # ---- queue + index.html

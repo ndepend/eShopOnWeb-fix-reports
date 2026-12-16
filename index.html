@@ -26,7 +26,9 @@ The repository allows one open pull request per outside contributor, so they are
 <p>The runs were made on 1 December 2026 on <code>main</code> decc7d8. Since then, <code>main</code> has gained its own tests for part of the same code
 (<a href="https://github.com/NimblePros/eShopOnWeb/issues/419">#419</a>, <a href="https://github.com/NimblePros/eShopOnWeb/issues/421">#421</a>, <a href="https://github.com/NimblePros/eShopOnWeb/issues/424">#424</a>), so the queued branches are rebased on the current <code>main</code>, and the tests that overlap are dropped
 (each pull request says which).
-PR09 comes from a second series of runs, made on 14 December 2026 on <code>main</code> a5d24f0 with PR03, PR04 and PR05 applied.</p>
+PR09 comes from a second series of runs, made on 14 December 2026 on <code>main</code> a5d24f0 with PR03, PR04 and PR05 applied.
+PR10 and PR12 to PR14 come from a third series, made on 15 December 2026 on <code>main</code> c68a781 with PR03, PR04 and PR09 applied and the <code>bunit</code> package referenced by hand
+(<a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a> asks for a decision on bUnit: PR10 proposes it, and PR12 to PR14 are sent only if it is merged).</p>
 <table>
   <thead><tr><th>Run</th><th>Project</th><th>Scope</th><th>Status</th><th>Report</th><th>Code</th></tr></thead>
   <tbody>
@@ -58,12 +60,32 @@ PR09 comes from a second series of runs, made on 14 December 2026 on <code>main<
     <tr>
       <td>PR03</td><td>Web</td><td>Catalog paging, basket, checkout, user log enrichment</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a>)</td>
       <td><a href="PR03-new-tests/NDependReport.html">NDepend report</a></td>
-      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr03-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/aa54ac1fcbe21d17130ca656c6585b622f2f4d87">commit aa54ac1</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr03-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/aa7913c94dcf6ac9639a25cf4e43c711a903b06c">commit aa7913c</a></td>
     </tr>
     <tr>
       <td>PR09</td><td>Web</td><td>2FA pages, external logins, profile update: the failure paths left</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/414">#414</a>)</td>
       <td><a href="PR09-new-tests/NDependReport.html">NDepend report</a></td>
       <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr09-web">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/95c9409164f63bed9b427ca0d1a6adab16ab9abf">commit 95c9409</a></td>
+    </tr>
+    <tr>
+      <td>PR10</td><td>BlazorAdmin</td><td>bUnit added; catalog item pages (Create, Edit, Delete, Details, List)</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a>)</td>
+      <td><a href="PR10-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/NimblePros/eShopOnWeb/compare/main...ndepend:eShopOnWeb:test/397-pr10-blazoradmin">diff vs main</a> · <a href="https://github.com/ndepend/eShopOnWeb/commit/e91b689d5ed05956066730108c442c324b89dfd5">commit e91b689</a></td>
+    </tr>
+    <tr>
+      <td>PR12</td><td>BlazorAdmin</td><td>Role pages (Create, Edit, Delete, members, List), with bUnit</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a>)</td>
+      <td><a href="PR12-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/ndepend/eShopOnWeb/commit/68437427caa8fa2b41b561170b398fc3e4e3d2f1">commit 6843742</a> (on top of PR10)</td>
+    </tr>
+    <tr>
+      <td>PR13</td><td>BlazorAdmin</td><td>User pages (Create, Edit, Delete, List), with bUnit</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a>)</td>
+      <td><a href="PR13-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/ndepend/eShopOnWeb/commit/57d65f66c1030b90d5d486ea2db8e548c6de0142">commit 57d65f6</a> (on top of PR10)</td>
+    </tr>
+    <tr>
+      <td>PR14</td><td>BlazorAdmin</td><td>Layout, navigation menu, logout, toast and shared components, with bUnit</td><td>Queued (part of <a href="https://github.com/NimblePros/eShopOnWeb/issues/415">#415</a>)</td>
+      <td><a href="PR14-new-tests/NDependReport.html">NDepend report</a></td>
+      <td><a href="https://github.com/ndepend/eShopOnWeb/commit/85b1d3279cc1f45b649bb5ebda72371973505843">commit 85b1d32</a> (on top of PR10)</td>
     </tr>
     <tr>
       <td>PR01</td><td>Infrastructure</td><td>JWT token issuance and signing key validation</td><td>Not sent: <a href="https://github.com/NimblePros/eShopOnWeb/issues/421">#421</a> covers it</td>
