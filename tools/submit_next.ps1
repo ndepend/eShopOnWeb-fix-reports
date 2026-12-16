@@ -149,7 +149,8 @@ $remotes = Invoke-Git $Clone remote
 if ($remotes -notcontains 'upstream') { Invoke-Git $Clone remote add upstream "https://github.com/$Upstream.git" | Out-Null }
 Write-Step 'fetching upstream main and the queued branch'
 Invoke-Git $Clone fetch -q upstream main | Out-Null
-Invoke-Git $Clone fetch -q origin "$($next.branch):refs/remotes/origin/$($next.branch)" | Out-Null
+# "+": a queued branch may have been force-pushed since this clone last saw it (a refreshed commit message): without it git refuses the update
+Invoke-Git $Clone fetch -q origin "+$($next.branch):refs/remotes/origin/$($next.branch)" | Out-Null
 try { Invoke-Git $Clone cherry-pick --abort | Out-Null } catch { }   # a leftover from an interrupted launch
 Invoke-Git $Clone reset -q --hard | Out-Null
 Invoke-Git $Clone clean -q -fd | Out-Null
