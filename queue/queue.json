@@ -29,11 +29,13 @@
                     {
                         "id":  "PR03",
                         "branch":  "test/397-pr03-web",
-                        "commit":  "aa7913c94dcf6ac9639a25cf4e43c711a903b06c",
+                        "commit":  "bac22a329e020e5c631444093086eb1a6a9e4e3b",
                         "issues":  [
                                        414
                                    ],
-                        "status":  "queued"
+                        "status":  "open",
+                        "pr":  451,
+                        "openedAt":  "2026-12-17"
                     },
                     {
                         "id":  "SEC1",
