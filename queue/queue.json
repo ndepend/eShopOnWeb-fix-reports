@@ -33,9 +33,10 @@
                         "issues":  [
                                        414
                                    ],
-                        "status":  "open",
+                        "status":  "merged",
                         "pr":  451,
-                        "openedAt":  "2026-12-17"
+                        "openedAt":  "2026-12-17",
+                        "mergedAt":  "2026-12-17T16:32:51Z"
                     },
                     {
                         "id":  "SEC1",
