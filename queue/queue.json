@@ -50,11 +50,13 @@
                     {
                         "id":  "PR09",
                         "branch":  "test/397-pr09-web",
-                        "commit":  "95c9409164f63bed9b427ca0d1a6adab16ab9abf",
+                        "commit":  "4c54ae1c1dbc1294903e3f9fa35f16d7bfff4803",
                         "issues":  [
                                        414
                                    ],
-                        "status":  "queued"
+                        "status":  "open",
+                        "pr":  460,
+                        "openedAt":  "2026-12-22"
                     },
                     {
                         "id":  "PR10",
