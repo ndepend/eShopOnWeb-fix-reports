@@ -83,11 +83,13 @@
                     {
                         "id":  "PR12",
                         "branch":  "test/397-pr12-blazoradmin",
-                        "commit":  "68437427caa8fa2b41b561170b398fc3e4e3d2f1",
+                        "commit":  "0fba7b1afa0a311fb8f41f3e17cd9f952fa1c3b6",
                         "issues":  [
                                        415
                                    ],
-                        "status":  "queued"
+                        "status":  "open",
+                        "pr":  466,
+                        "openedAt":  "2026-12-25"
                     },
                     {
                         "id":  "PR13",
