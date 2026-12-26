@@ -87,9 +87,10 @@
                         "issues":  [
                                        415
                                    ],
-                        "status":  "open",
+                        "status":  "merged",
                         "pr":  466,
-                        "openedAt":  "2026-12-25"
+                        "openedAt":  "2026-12-25",
+                        "mergedAt":  "2026-12-26T05:15:51Z"
                     },
                     {
                         "id":  "PR13",
