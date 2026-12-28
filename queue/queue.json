@@ -99,9 +99,10 @@
                         "issues":  [
                                        415
                                    ],
-                        "status":  "open",
+                        "status":  "merged",
                         "pr":  468,
-                        "openedAt":  "2026-12-26"
+                        "openedAt":  "2026-12-26",
+                        "mergedAt":  "2026-12-27T15:14:28Z"
                     },
                     {
                         "id":  "PR14",
