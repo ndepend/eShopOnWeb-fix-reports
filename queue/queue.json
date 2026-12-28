@@ -107,11 +107,13 @@
                     {
                         "id":  "PR14",
                         "branch":  "test/397-pr14-blazoradmin",
-                        "commit":  "85b1d3279cc1f45b649bb5ebda72371973505843",
+                        "commit":  "36e22fe167321babd292aa3d405cd274dfb17e5f",
                         "issues":  [
                                        415
                                    ],
-                        "status":  "queued"
+                        "status":  "open",
+                        "pr":  469,
+                        "openedAt":  "2026-12-28"
                     },
                     {
                         "id":  "PR15",
